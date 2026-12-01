@@ -5,7 +5,7 @@
 
 from __future__ import annotations
 
-__all__ = ('unittests',)
+__all__ = ("unittests",)
 
 from ..util import *
 

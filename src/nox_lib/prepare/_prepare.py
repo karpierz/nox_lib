@@ -5,7 +5,7 @@
 
 from __future__ import annotations
 
-__all__ = ('prep_cmd',)
+__all__ = ("prep_cmd",)
 
 from ..util import *
 

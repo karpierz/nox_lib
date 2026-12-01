@@ -5,7 +5,7 @@
 
 from __future__ import annotations
 
-__all__ = ('coverage',)
+__all__ = ("coverage",)
 
 from ..util import *
 

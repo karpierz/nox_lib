@@ -5,7 +5,7 @@
 
 from __future__ import annotations
 
-__all__ = ('clean_cmd', 'cleanup')
+__all__ = ("clean_cmd", "cleanup")
 
 import subprocess
 

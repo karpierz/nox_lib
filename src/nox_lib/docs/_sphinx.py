@@ -5,7 +5,7 @@
 
 from __future__ import annotations
 
-__all__ = ('sphinx',)
+__all__ = ("sphinx",)
 
 from ..util import *
 

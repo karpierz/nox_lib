@@ -5,7 +5,7 @@
 
 from __future__ import annotations
 
-__all__ = ('flake8',)
+__all__ = ("flake8",)
 
 from ..util import *
 

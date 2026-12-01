@@ -5,7 +5,7 @@
 
 from __future__ import annotations
 
-__all__ = ('on_pypi',)
+__all__ = ("on_pypi",)
 
 from ..util import *
 

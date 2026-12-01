@@ -5,7 +5,7 @@
 
 from __future__ import annotations
 
-__all__ = ('docs_on_readthedocs',)
+__all__ = ("docs_on_readthedocs",)
 
 from ..util import *
 

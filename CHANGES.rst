@@ -1,6 +1,11 @@
 Changelog
 =========
 
+0.5.3 (2026-12-01)
+------------------
+- Added support for Python 3.16
+- Setup updates, fixes and improvements.
+
 0.5.2 (2026-11-20)
 ------------------
 - 100% code linting.

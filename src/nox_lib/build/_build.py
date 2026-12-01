@@ -5,7 +5,7 @@
 
 from __future__ import annotations
 
-__all__ = ('build', 'build_sdist', 'build_wheel', 'build_wheel_py', 'build_check')
+__all__ = ("build", "build_sdist", "build_wheel", "build_wheel_py", "build_check")
 
 from ..util import *
 
@@ -24,7 +24,7 @@ def build(session: nox_ext.Session, *,
         check_args += ["--ignore-bad-ideas",
                        ",".join(ignore_bad_ideas)]
     session.py("-m", "check_manifest", *check_args)
-    session.py("-m", "build")
+    session.py("-m", "build", "--sdist", "--wheel")
     if with_check:
         # Verify distribution files
         session.py("-m", "twine", "check", dist_path/"*")

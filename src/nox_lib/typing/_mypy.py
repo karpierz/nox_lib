@@ -5,7 +5,7 @@
 
 from __future__ import annotations
 
-__all__ = ('mypy',)
+__all__ = ("mypy",)
 
 from ..util import *
 
