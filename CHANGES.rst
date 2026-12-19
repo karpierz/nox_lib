@@ -1,6 +1,12 @@
 Changelog
 =========
 
+0.5.6 (2026-12-19)
+------------------
+- Added support for nmake in build.
+- Added '--strict' option for twine checks.
+- Setup update.
+
 0.5.3 (2026-12-01)
 ------------------
 - Added support for Python 3.16

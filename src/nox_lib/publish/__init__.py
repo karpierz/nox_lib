@@ -1,8 +1,10 @@
-# Copyright (c) 2025 Adam Karpierz
+# flake8-in-file-ignores: noqa: F401,F403
+
+# SPDX-FileCopyrightText: 2025 Adam Karpierz
 # SPDX-License-Identifier: Zlib
 
 from __future__ import annotations
 
-from ._pypi        import *  # noqa: F401, F403
-from ._gh_pages    import *  # noqa: F401, F403
-from ._readthedocs import *  # noqa: F401, F403
+from ._pypi        import *
+from ._gh_pages    import *
+from ._readthedocs import *

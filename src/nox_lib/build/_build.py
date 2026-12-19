@@ -1,6 +1,6 @@
 # flake8-in-file-ignores: noqa: F403,F405
 
-# Copyright (c) 2025 Adam Karpierz
+# SPDX-FileCopyrightText: 2025 Adam Karpierz
 # SPDX-License-Identifier: Zlib
 
 from __future__ import annotations
@@ -27,7 +27,7 @@ def build(session: nox_ext.Session, *,
     session.py("-m", "build", "--sdist", "--wheel")
     if with_check:
         # Verify distribution files
-        session.py("-m", "twine", "check", dist_path/"*")
+        session.py("-m", "twine", "check", "--strict", dist_path/"*")
 
 
 def build_sdist(session: nox_ext.Session, *,
@@ -47,7 +47,7 @@ def build_sdist(session: nox_ext.Session, *,
     session.py("-m", "build", "--sdist")
     if with_check:
         # Verify distribution files
-        session.py("-m", "twine", "check", dist_path/"*")
+        session.py("-m", "twine", "check", "--strict", dist_path/"*")
 
 
 def build_wheel(session: nox_ext.Session, *,
@@ -67,7 +67,7 @@ def build_wheel(session: nox_ext.Session, *,
     session.py("-m", "build", "--wheel")
     if with_check:
         # Verify distribution files
-        session.py("-m", "twine", "check", dist_path/"*")
+        session.py("-m", "twine", "check", "--strict", dist_path/"*")
 
 
 def build_wheel_py(session: nox_ext.Session, *,
@@ -97,4 +97,4 @@ def build_check(session: nox_ext.Session, *,
                        ",".join(ignore_bad_ideas)]
     session.py("-m", "check_manifest", *check_args)
     # Verify distribution files
-    session.py("-m", "twine", "check", dist_path/"*")
+    session.py("-m", "twine", "check", "--strict", dist_path/"*")

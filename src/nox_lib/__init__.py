@@ -1,4 +1,4 @@
-# Copyright (c) 2025 Adam Karpierz
+# SPDX-FileCopyrightText: 2025 Adam Karpierz
 # SPDX-License-Identifier: Zlib
 
 from __future__ import annotations
@@ -15,7 +15,7 @@ __all__ = (
     "lint",
     "util",
 )
-__dir__ = lambda: __all__
+__dir__ = lambda: list(__all__)
 
 from . import prepare
 from . import cleanup

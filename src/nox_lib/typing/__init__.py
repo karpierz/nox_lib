@@ -1,8 +1,8 @@
-# flake8-in-file-ignores: noqa: A005
+# flake8-in-file-ignores: noqa: A005,F401,F403
 
-# Copyright (c) 2025 Adam Karpierz
+# SPDX-FileCopyrightText: 2025 Adam Karpierz
 # SPDX-License-Identifier: Zlib
 
 from __future__ import annotations
 
-from ._mypy import *  # noqa: F401, F403
+from ._mypy import *

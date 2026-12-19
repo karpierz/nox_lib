@@ -53,7 +53,7 @@ clone the sources:
 
   .. parsed-literal::
 
-    git clone |respository| |package|
+    git clone |repository| |package|
 
 and run:
 
@@ -93,7 +93,7 @@ Sponsoring
 .. |package| replace:: nox_lib
 .. |package_bold| replace:: **nox_lib**
 .. |copyright| replace:: Copyright (c) 2025-2026 Adam Karpierz
-.. |respository| replace:: https://github.com/karpierz/nox_lib
+.. |repository| replace:: https://github.com/karpierz/nox_lib
 .. _Development page: https://github.com/karpierz/nox_lib
 .. _PyPI record: https://pypi.org/project/nox-lib/
 .. _Documentation: https://karpierz.github.io/nox_lib/
